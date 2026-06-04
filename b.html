@@ -1,0 +1,26 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Event Handling Example</title>
+
+    <script type="text/javascript">
+        // Function to handle button click
+        function showMessage() {
+            document.getElementById("output").innerHTML = "Button Clicked! Hello User 👋";
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Event Handling Demo</h2>
+
+    <!-- Button with click event -->
+    <button onclick="showMessage()">Click Me</button>
+
+    <!-- Area to display message -->
+    <div id="output" style="margin-top:20px; color:blue;"></div>
+
+</body>
+</html>

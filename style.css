@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, #121212, #000000);
+    font-family: 'Ubuntu', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    height: 70px;
+    background: rgba(0, 0, 0, 0.95);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 0 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+nav ul li {
+    padding: 0 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+nav ul li:hover {
+    color: #1DB954;
+    transform: scale(1.05);
+}
+
+/* BRAND */
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: 30px;
+    color: #1DB954;
+}
+
+.brand img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    min-height: 72vh;
+    width: 75%;
+    margin: 30px auto 150px auto;
+    padding: 35px;
+    border-radius: 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+        url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=1200&auto=format&fit=crop");
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    backdrop-filter: blur(5px);
+}
+
+.container h1 {
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #1DB954;
+}
+
+/* SONG ITEMS */
+
+.songitem {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+
+    margin: 14px 0;
+    padding: 0 20px;
+    border-radius: 15px;
+
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.songitem:hover {
+    transform: translateY(-3px) scale(1.01);
+    background: rgba(255,255,255,0.18);
+}
+
+.songitem img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.songitem span {
+    flex: 1;
+    margin-left: 20px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* TIMESTAMP */
+
+.timestamp {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #ddd;
+}
+
+.timestamp i {
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.2rem;
+}
+
+.timestamp i:hover {
+    color: #1DB954;
+    transform: scale(1.2);
+}
+
+/* BOTTOM PLAYER */
+
+.bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 120px;
+
+    background: rgba(0,0,0,0.95);
+    backdrop-filter: blur(12px);
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+}
+
+/* PROGRESS BAR */
+
+#myprogressbar {
+    width: 80vw;
+    cursor: pointer;
+    accent-color: #1DB954;
+}
+
+/* PLAYER ICONS */
+
+.icon {
+    margin-top: 18px;
+}
+
+.icon i {
+    margin: 0 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon i:hover {
+    color: #1DB954;
+    transform: scale(1.15);
+}
+
+/* SONG INFO */
+
+.songinfo {
+    position: absolute;
+    left: 8vw;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: #ddd;
+}
+
+.songinfo img {
+    width: 45px;
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1DB954;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .container {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .songitem {
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    .songitem span {
+        font-size: 0.9rem;
+    }
+
+    .songinfo {
+        left: 5vw;
+        font-size: 0.8rem;
+    }
+
+    nav ul li {
+        padding: 0 8px;
+        font-size: 0.9rem;
+    }
+
+    .icon i {
+        margin: 0 10px;
+    }
+}

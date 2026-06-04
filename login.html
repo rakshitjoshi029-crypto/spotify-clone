@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify Login</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #121212, #000000);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-container {
+            background: #181818;
+            padding: 40px;
+            border-radius: 10px;
+            width: 350px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .login-container h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: none;
+            outline: none;
+            background: #282828;
+            color: white;
+        }
+
+        .login-container input::placeholder {
+            color: #b3b3b3;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 25px;
+            background: #1DB954;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .login-btn:hover {
+            background: #1ed760;
+        }
+
+        .divider {
+            margin: 20px 0;
+            color: #b3b3b3;
+            font-size: 14px;
+        }
+
+        .signup {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .signup a {
+            color: #1DB954;
+            text-decoration: none;
+        }
+
+        .signup a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h1>Spotify</h1>
+        <form onsubmit="return loginUser()"> <input type="text" id="Username" placeholder="Email or Username" required>
+            <input type="password" id="password" placeholder="Password" required> <button class="login-btn"
+                type="submit">Log In</button> </form>
+        <div class="divider">or</div> <button class="login-btn" style="background:#535353;">Continue with
+            Google</button>
+        <div class="signup"> Don't have an account? <a href="#">Sign up</a> </div>
+    </div>
+    <script> function loginUser() { let Username = document.getElementById("Username").value; let password = document.getElementById("password").value; if (Username === "admin" && password === "1234") { window.location.href = "spotify.html"; } else { alert("Invalid login!"); } return false; } </script>
+</body>
+
+</html>
